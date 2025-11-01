@@ -1,0 +1,11 @@
+# .gitignore
+
+# Ignorar bases de datos locales (SQLite)
+# Render no necesita tu DB local, la creará vacía la primera vez.
+*.db
+*.sqlite
+
+# Ignorar archivos de caché y entornos virtuales de Python
+__pycache__/
+*.pyc
+venv/
